@@ -1,6 +1,6 @@
 # LocalStack → Floci 전환: 테스트 실패에서 배운 것
 
-> 관련: [Issue #14](https://github.com/haeinChoe/guardbench-backend/issues/14) · [PR #15](https://github.com/haeinChoe/guardbench-backend/pull/15) · [ADR 0015](https://github.com/haeinChoe/guardbench-backend/blob/agent/14-floci-sqs-emulator/docs/decisions/0015-floci-sqs-test-emulator.md) (PR 머지 전에는 브랜치 링크)
+> 관련: [Issue #14](https://github.com/haeinChoe/guardbench-backend/issues/14) · [PR #15](https://github.com/haeinChoe/guardbench-backend/pull/15) · [ADR 0015](https://github.com/haeinChoe/guardbench-backend/blob/dev/docs/decisions/0015-floci-sqs-test-emulator.md) (PR 머지 전에는 브랜치 링크)
 > 작성일: 2026-11-07
 
 SQS 통합 테스트의 에뮬레이터를 LocalStack에서 Floci로 바꿨더니 21개 중 3개가 실패했다. 이 페이지는 실패 원인을 어떻게 추적했는지, 그리고 거기서 배운 내용을 정리한 학습용 기록이다.
